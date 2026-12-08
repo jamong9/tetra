@@ -9,6 +9,9 @@
         "ItemStackMixin",
         "PlayerEntityMixin"
     ],
+    "client": [
+        "compat.HoldMyItemsUseAnimationMixin"
+    ],
     "injectors": {
         "defaultRequire": 1
     },
